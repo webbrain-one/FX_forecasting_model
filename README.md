@@ -1,3 +1,5 @@
+
+
 # Foreign Exchange Forecasting Model (for the paper): Can Interest Rate Factors Explain Exchange Rate Fluctuations?
 The level, slope, and curvature of the yield curve are known predictors of excess bond
 returns and economic activity, reflecting time variation in investors’ risk premia. In this
@@ -13,6 +15,16 @@ profitable currency portfolios relative to standard carry trade strategies.
 * **main.py** contains the code for foreign exchange forecasting model.  
 * **data** folder contains all the data files required for running the forecasting model. 
 * **imports.py** contains imports of all python packages necessary for running the foreign exchange forecasting model code. 
+
+## Dependencies
+To run the code, ensure you have the following Python packages installed:
+* `pandas`
+* `numpy`
+* `scikit-learn`
+* `scipy`
+* `matplotlib`
+* `seaborn`
+* `tqdm`
 
 ## More Info
 * This code reproduces the out-of-sample forecasting exercise in Section 7, following Equation (B.37) derived in the [Online Appendix.](https://www.sciencedirect.com/science/article/abs/pii/S0927539821000050)
